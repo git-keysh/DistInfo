@@ -1,0 +1,27 @@
+PHYSICAL DRIVE INFORMATION
+================================================================================
+
+Disk #2: WDC WD5000AAKX-75U6AA0
+  Serial: WD-WCC2E5ULJ0U1
+  Size: 465 GB
+  Type: Fixed hard disk media
+
+Disk #1: ST500DM002-1BD142
+  Serial: Z6ELYH1B
+  Size: 465 GB
+  Type: Fixed hard disk media
+
+Disk #3: HGST HTS545050A7E380
+  Serial: TE85113R2AXUYJ
+  Size: 465 GB
+  Type: Fixed hard disk media
+
+Disk #0: KINGSTON SA400S37480G
+  Serial: 50026B77853E9BF1
+  Size: 447 GB
+  Type: Fixed hard disk media
+
+
+PARTITION INFORMATION
+================================================================================
+
